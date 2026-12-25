@@ -1,3 +1,1 @@
-<p align="center">
-  <img src="./download.gif" alt="Banner" width="100%" />
-</p>
+i spend my weekends building [symphony](https://github.com/Sarthakischauhan/symphony), a coding agent that’s supposed to give me my weekends back.
