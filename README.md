@@ -2,8 +2,12 @@
   <img src="./download.gif" alt="Banner" width="100%" />
 </p>
 
-I'm Sarthak, a software engineer at Tesla. I work on voice agents and web products.
+I'm Sarthak. I build voice agents at [Tesla](https://www.tesla.com/).
 
-Outside work, I build [Symphony](https://github.com/Sarthakischauhan/symphony), a terminal coding agent and the Python harness behind it. I use the same harness to review pull requests with [Garmrr](https://github.com/Sarthakischauhan/garmrr) and run background tasks while I talk to [Osmo](https://github.com/Sarthakischauhan/osmo).
+I built [Symphony](https://github.com/Sarthakischauhan/symphony) to write code in my terminal. Then I gave it a voice with [Osmo](https://osmo.sarchauhan.dev/) and put it on code review duty with [Garmrr](https://github.com/Sarthakischauhan/garmrr).
 
-[Website](https://www.sarchauhan.dev/) · [Writing](https://www.sarchauhan.dev/blog) · [LinkedIn](https://www.linkedin.com/in/sarthakchauhan01/)
+[Who watches the watchmen?](https://github.com/Sarthakischauhan/garmrr/pull/9#discussion_r4998670813)
+
+[Writing](https://www.sarchauhan.dev/blog) · [Website](https://www.sarchauhan.dev/) · [LinkedIn](https://www.linkedin.com/in/sarthakchauhan01/)
+
+<sub>New Delhi → San Jose &nbsp; · &nbsp; <span title="Squat / Bench / Deadlift (lb)">315 / 205 / 405</span></sub>
